@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui">
+        <div id="status">輪到 X 行棋</div>
+        <div id="controls">
+            <select id="gameMode">
+                <option value="pvp">人 vs 人</option>
+                <option value="pve">人 vs 電腦</option>
+            </select>
+            <label style="font-size: 0.9rem; cursor: pointer;">
+                <input type="checkbox" id="centerCellToggle" checked> 包含中心格
+            </label>
+            <button id="resetBtn">重新開始</button>
+        </div>
+    </div>
+    <div id="canvas-container"></div>
+    
+    <!-- Import Three.js from CDN -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
